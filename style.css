@@ -1,0 +1,47 @@
+
+body{
+    background-color: #011C42;
+}
+
+.parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.child {
+    display: flex;
+    justify-content: center;
+    margin: 2%;
+    gap: 14px;
+}
+
+.parent p {
+    color: #c2a9d7;
+}
+.parent h1 {
+    color: #fff;
+    max-width: 55%;
+}
+
+button.py-3.px-5.btn1 {
+    background-color: rgb(251,156,229);
+    color: #5C0047;
+    /* text-decoration: none; */
+    /* outline: none !important; */
+    border: none;
+    /* border-radius: 20px; */
+}
+
+button.py-3.px-5.btn2 {
+    border: none;
+    border: 1px solid #C99CE5;
+    color: #C99CE5;
+    background-color: #011C42;
+}
+
+.child p {
+    color: #7e8b95;
+}
